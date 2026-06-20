@@ -1,0 +1,4 @@
+certbot/
+logs/
+backups/
+.env
